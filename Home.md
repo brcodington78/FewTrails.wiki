@@ -4,7 +4,7 @@ Welcome to the FewTrails wiki!
 
 FewTrails Live
 
-* MVP list
+* 
 * Schema
 * Sample State
 * Fronted routes and components
