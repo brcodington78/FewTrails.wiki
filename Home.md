@@ -5,7 +5,7 @@ Welcome to the FewTrails wiki!
 FewTrails Live
 
 * [MVP list](https://github.com/brcodington78/FewTrails/wiki/mvp-list)
-* Schema
+* [Schema](https://github.com/brcodington78/FewTrails/wiki/schema)
 * Sample State
 * Fronted routes and components
 * Backend routes
