@@ -1,6 +1,6 @@
 Welcome to the FewTrails wiki!
 
-# FewTrails Desgn Documents
+# FewTrails Design Documents
 
 FewTrails Live
 
