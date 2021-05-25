@@ -23,5 +23,15 @@
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | name        | string    | not null, indexed, unique |
-|             |           |                           |
+
+## reviews
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| rating      | integer   | not null              |
+| body        | string    |                       |
+| user_id     | integer   | not null, indexed     |
+| trail_id    | integer   | not null, indexed     |
+
 
