@@ -24,6 +24,7 @@ FewTrails is a clone of AllTrails made by yours truly! This application allows u
 ### 6. Upload photos of Trails(5/07/2021)
 *Logged in users can upload photos
 *Links to photos are saved to database
+*Users can delete their uploaded photos.
 
 ### 7. Search for Trails(5/09/2021)
 *Users can search for trails
