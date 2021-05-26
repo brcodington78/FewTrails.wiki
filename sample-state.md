@@ -3,24 +3,24 @@
         parks: {
             1: {
                 id: 1,
-                name: "Yosemite"
+                title: "Yosemite"
             }
             2: {
                 id:2,
-                name: "Sunol"
+                title: "Sunol"
             }
         }
         trails: {
             1: {
                 id: 1,
-                name: "Upper Yosemite Falls Trail",
+                title: "Upper Yosemite Falls Trail",
                 date: "06/15/21",
                 author_id: 2,
                 park_id: 1,
             }
             2: {
                 id: 2,
-                name: "Vernal Falls",
+                title: "Vernal Falls",
                 author_id: "1",
                 park_id: "1"
 
@@ -46,13 +46,13 @@
         photos: {
             1: {
                 id: 1,
-                name: "Falls",
+                title: "Falls",
                 author_id: 3,
                 trail_id: 1
             }
             2: {
                 id: 2,
-                name: "cliffside"
+                title: "cliffside",
                 author_id: 1,
                 trail_id: 2
             }
@@ -70,7 +70,7 @@
 
         ui: {
             loading: true/false,
-            modal: true/false,
+            modal: true/false
         }
 
         errors: {
