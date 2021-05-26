@@ -31,7 +31,29 @@
 | id          | integer   | not null, primary key |
 | rating      | integer   | not null              |
 | body        | string    |                       |
-| user_id     | integer   | not null, indexed     |
+| user_id     | integer   | not null, indexed,    |
 | trail_id    | integer   | not null, indexed     |
+
+## photos
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | string    | not null              |
+| date        | string    | not null              |
+| trail_id    | integer   | not null, indexed     |
+| author_id   | integer   | not null, indexed     |
+| park_id     | integer   | not null, indexed     |
+
+## trails
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | string    | not null              |
+| date        | string    | not null              |
+| trail_id    | integer   | not null, indexed     |
+| author_id   | integer   | not null, indexed     |
+| park_id     | integer   | not null, indexed     |
 
 
