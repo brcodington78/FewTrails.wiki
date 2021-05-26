@@ -52,7 +52,6 @@
 | id          | integer   | not null, primary key |
 | name        | string    | not null              |
 | date        | string    | not null              |
-| trail_id    | integer   | not null, indexed     |
 | author_id   | integer   | not null, indexed     |
 | park_id     | integer   | not null, indexed     |
 
