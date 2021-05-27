@@ -1,6 +1,9 @@
 # Backend Routes
 
 ***
-### HTML
+## HTML
 ***
-* > GET
+* GET ```StaticPagesController#root
+
+***
+
