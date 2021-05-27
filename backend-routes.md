@@ -23,8 +23,8 @@ users
 * GET /api/parks/:id - return park 
 
 ### trails
-GET /api/trails - returns relevant trails (filtered by data/params)
-GET /api/trails - returns park
+*GET /api/trails - returns relevant trails (filtered by data/params)
+*GET /api/trails - returns park
 
 ###reviews
 *GET /api/reviews - returns relevant reviews (filtered by data/params)
@@ -34,4 +34,7 @@ GET /api/trails - returns park
 *DELETE /api/reviews/:id - remove a review
 
 ###photos
-*GET /api/photos
+*GET /api/photos - returns relevant photos (filtered by data/params)
+*GET /api/photos/:id - returns photo
+*POST /api/photos - creates a photo
+*DELETE /api/photos/:id - remove a photo
