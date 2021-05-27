@@ -22,15 +22,15 @@
 * GET /api/parks/:id - return park 
 
 ### trails
-*GET /api/trails - returns relevant trails (filtered by data/params)
-*GET /api/trails - returns park
+* GET /api/trails - returns relevant trails (filtered by data/params)
+* GET /api/trails - returns park
 
-###reviews
-*GET /api/reviews - returns relevant reviews (filtered by data/params)
-*GET /api/chirps/:id - returns review 
-*POST /api/reviews - creates a review
-*PATCH /api/reviews/:id - edit a review
-*DELETE /api/reviews/:id - remove a review
+### reviews
+* GET /api/reviews - returns relevant reviews (filtered by data/params)
+* GET /api/chirps/:id - returns review 
+* POST /api/reviews - creates a review
+* PATCH /api/reviews/:id - edit a review
+* DELETE /api/reviews/:id - remove a review
 
 ###photos
 *GET /api/photos - returns relevant photos (filtered by data/params)
