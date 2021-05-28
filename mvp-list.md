@@ -9,11 +9,13 @@ FewTrails is a clone of AllTrails made by yours truly! This application allows u
 ### 3. New account, creation, login, and guest/demo login(06/02/2021, 2 days)
 * Users can sign up, log out
 * Users can use a demo login to try the site
+* Users can delete account
 * Users can't use certain feature without logging in (reviewing trails, publishing photos)
 
 ### 4. Rating/Reviewing Trails(06/04/2021, 1 day)
-* Logged in user can give a trail a rating
-* Logged in user can give a trail a written review
+* Logged in users can give a trail a rating
+* Logged in users can give a trail a written review
+* Logged in users can delete their own reviews
 * Other logged and unlogged in users can see reviews/ratings
 
 ### 5. Favoriting trails(06/05/2021, 2 days)
