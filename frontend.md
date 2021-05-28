@@ -10,7 +10,7 @@
       * `TrailIndexItem`
 * `/trail/:trailId`
    * `TrailShow`
-   * `/reviews/new'
+   * `/reviews/new`
       * `ReviewForm`
    * `PhotosIndex`
       * `PhotosIndexItem`
