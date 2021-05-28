@@ -27,7 +27,7 @@
 
 ### reviews
 * GET /api/reviews - returns relevant reviews (filtered by data/params)
-* GET /api/chirps/:id - returns review 
+* GET /api/reviews/:id - returns review 
 * POST /api/reviews - creates a review
 * PATCH /api/reviews/:id - edit a review
 * DELETE /api/reviews/:id - remove a review
