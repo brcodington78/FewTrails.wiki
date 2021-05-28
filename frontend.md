@@ -3,7 +3,7 @@
 * `/login`
    * `SessionForm`
 * `/signup`
-   * SessionForm
+   * `SessionForm`
 * `/park/:parkId`
    * `MapComponent`
    * `TrailIndex`
