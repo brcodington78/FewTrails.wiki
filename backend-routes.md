@@ -8,7 +8,7 @@
 
 ## API Endpoints
 
-***
+
 ### users
 * GET /api/users 
 * POST /api/user - sign up
