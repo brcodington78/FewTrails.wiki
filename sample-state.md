@@ -1,4 +1,5 @@
-```{
+```
+{
     entities: {
         parks: {
             1: {
@@ -68,19 +69,20 @@
             }
         }
 
-        ui: {
-            loading: true/false,
-            modal: true/false
-        }
-
-        errors: {
-            login" ["Incorrect username/password combination],
-            reviewForm: ["Review form cannot be blank"],
-            signUpForm: ["user name is taken"]
-        },
-
-        session: { currentUserId: 2}
 
 
     }
+
+    ui: {
+        loading: true/false,
+        modal: true/false
+    }
+
+    errors: {
+        login" ["Incorrect username/password combination],
+        reviewForm: ["Review form cannot be blank"],
+        signUpForm: ["user name is taken"]
+    },
+
+    session: { currentUserId: 2}
 }
