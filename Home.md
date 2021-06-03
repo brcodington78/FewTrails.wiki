@@ -2,7 +2,7 @@ Welcome to the FewTrails wiki!
 
 # FewTrails Design Documents
 
-FewTrails Live
+[FewTrails Live](https://fewtrails.herokuapp.com/)
 
 * [MVP list](https://github.com/brcodington78/FewTrails/wiki/mvp-list)
 * [Schema](https://github.com/brcodington78/FewTrails/wiki/schema)
