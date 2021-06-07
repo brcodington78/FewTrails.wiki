@@ -12,25 +12,36 @@ FewTrails is a clone of AllTrails made by yours truly! This application allows u
 * Users can delete account
 * Users can't use certain feature without logging in (reviewing trails, publishing photos)
 
-### 4. Rating/Reviewing Trails(06/04/2021, 1 day)
+### 4. Trails
+* Trails have a show page
+* Trail properties are displayed: difficulty, length, elevation gain, route type, etc.
+* Trail has directions and share button
+* Have 12 trails seeded with information, 24 if time permits
+
+### 5. Parks
+* Parks have a show page
+* Parks have a map displayed and a description
+* Park's page should display pics at the top
+
+### 6. Rating/Reviewing Trails(06/04/2021, 1 day)
 * Logged in users can give a trail a rating
 * Logged in users can give a trail a written review
 * Logged in users can delete their own reviews
 * Other logged and unlogged in users can see reviews/ratings
 
-### 5. Favoriting trails(06/05/2021, 2 days)
-* Logged in users can favorite trails
-* Favorited trails are added to a favorites list
-* (maybe)Logged in users can create multiple lists
-
-### 6. Upload photos of Trails(5/07/2021. 2 days)
+### 7. Upload photos of Trails(5/07/2021. 2 days)
 * Logged in users can upload photos
 * Links to photos are saved to database
 * Users can delete their uploaded photos.
 
-### 7. Search for Trails(5/09/2021, 2 days)
+### 8. Search for Trails(5/09/2021, 2 days)
 * Users can search for trails
 
-### 8. (Bonus) Directions to trails
+### 9. Favoriting trails(06/05/2021, 2 days)
+* Logged in users can favorite trails
+* Favorited trails are added to a favorites list
+* (maybe)Logged in users can create multiple lists
 
-### 9. (Bonus) Share Button
+### 10. (Bonus) Directions to trails
+
+### 11. (Bonus) Share Button
