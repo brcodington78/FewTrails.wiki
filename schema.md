@@ -58,13 +58,19 @@
 
 ## trails
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| `id`          | integer   | not null, primary key |
-| `name`        | string    | not null              |
-| `date`        | string    | not null              |
-| `author_id`   | integer   | not null, indexed, foreign key     |
-| `park_id`     | integer   | not null, indexed, foreign key     |
+| column name            | data type | details               |
+|------------------------|-----------|-----------------------|
+| id                     | integer   | not null, primary key |
+| name                   | string    | not null              |
+| date                   | string    | not null              |
+| park_id                | integer   | not null, indexed     |
+| length_in_miles        | integer   | not null              |
+| elevation_gain_in_feet | integer   | not null              |
+| description            | string    | not null              |
+| tags                   | array     |                       |
+| start_coords           | array     | not null              |
+| created_at             | datetime  | not null              |
+| updated_at             | datetime  | not null              |
 
 * `author_id` references `users`
 * `park_id` references `parks`
