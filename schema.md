@@ -19,8 +19,10 @@
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
-| `id`          | integer   | not null, primary key     |
-| `name`        | string    | not null, indexed, unique |
+| id          | integer   | not null, primary key     |
+| name        | string    | not null, indexed, unique |
+| description | string    | not null                  |
+| map_url     | string    | not null                  |
 
 * index on `name, unique: true`
 
